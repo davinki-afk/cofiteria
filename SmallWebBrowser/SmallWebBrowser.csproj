@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FC1FFBE4-052F-4907-9EEA-2CE253C58467}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SmallWebBrowser</RootNamespace>
+    <AssemblyName>SmallWebBrowser</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodePage>65001</CodePage>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Compile Include="Address.cs" />
+    <Compile Include="BrowserForm.cs" />
+    <Compile Include="TangoWindow.cs" />
+    <Compile Include="BrowserIcons.cs" />
+    <Compile Include="BrowserTabs.cs" />
+    <Compile Include="ChromeBand.cs" />
+    <Compile Include="CertificatePins.cs" />
+    <Compile Include="DocumentView.cs" />
+    <Compile Include="Gopher.cs" />
+    <Compile Include="Page.cs" />
+    <Compile Include="PageLoader.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Wire.cs" />
+    <None Include="App.config" />
+    <EmbeddedResource Include="..\icon\arrow-180.png">
+      <LogicalName>SmallWebBrowser.Icons.arrow-180.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\arrow.png">
+      <LogicalName>SmallWebBrowser.Icons.arrow.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\arrow-circle-double-135.png">
+      <LogicalName>SmallWebBrowser.Icons.arrow-circle-double-135.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\go.png">
+      <LogicalName>SmallWebBrowser.Icons.go.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\cup.png">
+      <LogicalName>SmallWebBrowser.Icons.cup.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\cross.png">
+      <LogicalName>SmallWebBrowser.Icons.cross.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\plus.png">
+      <LogicalName>SmallWebBrowser.Icons.plus.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\folder-horizontal.png">
+      <LogicalName>SmallWebBrowser.Icons.folder-horizontal.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\star-empty.png">
+      <LogicalName>SmallWebBrowser.Icons.star-empty.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\star.png">
+      <LogicalName>SmallWebBrowser.Icons.star.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Bottom.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Bottom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Button.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Button.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Caption.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Caption.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Close.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Close.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\CloseButton.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.CloseButton.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Left.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Left.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Maximize.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Maximize.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Maximized.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Maximized.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Minimize.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Minimize.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Restore.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Restore.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Right.png">
+      <LogicalName>SmallWebBrowser.TangoFrame.Right.png</LogicalName>
+    </EmbeddedResource>
+    <ProjectReference Include="..\LegacyTls13\LegacyTls13\LegacyTls13.csproj">
+      <Project>{64D72150-85B9-4A46-9A24-0C0E20E93C27}</Project>
+      <Name>LegacyTls13</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
