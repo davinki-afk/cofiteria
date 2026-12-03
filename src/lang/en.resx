@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddBookmark" xml:space="preserve">
+    <value>Add bookmark</value>
+  </data>
+  <data name="AddToBar" xml:space="preserve">
+    <value>Add to bar</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="AllCacheCleared" xml:space="preserve">
+    <value>Cache cleared.</value>
+  </data>
+  <data name="AllFiles" xml:space="preserve">
+    <value>All files (*.*)</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>All time</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="BackgroundColor" xml:space="preserve">
+    <value>Background color…</value>
+  </data>
+  <data name="Bookmarks" xml:space="preserve">
+    <value>Bookmarks</value>
+  </data>
+  <data name="BookmarksBar" xml:space="preserve">
+    <value>Bookmarks bar</value>
+  </data>
+  <data name="BrowserMenu" xml:space="preserve">
+    <value>Browser menu</value>
+  </data>
+  <data name="Cache" xml:space="preserve">
+    <value>Cache</value>
+  </data>
+  <data name="CacheDisabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="CachedMediaCleared" xml:space="preserve">
+    <value>Media cache cleared.</value>
+  </data>
+  <data name="CachedPagesCleared" xml:space="preserve">
+    <value>Page cache cleared.</value>
+  </data>
+  <data name="CacheFifteenMinutes" xml:space="preserve">
+    <value>15 minutes</value>
+  </data>
+  <data name="CacheFiveMinutes" xml:space="preserve">
+    <value>5 minutes</value>
+  </data>
+  <data name="CacheLifetime" xml:space="preserve">
+    <value>Retention time</value>
+  </data>
+  <data name="CacheOneDay" xml:space="preserve">
+    <value>24 hours</value>
+  </data>
+  <data name="CacheOneHour" xml:space="preserve">
+    <value>1 hour</value>
+  </data>
+  <data name="CacheOneMinute" xml:space="preserve">
+    <value>1 minute</value>
+  </data>
+  <data name="CacheSession" xml:space="preserve">
+    <value>Until the browser closes</value>
+  </data>
+  <data name="CacheThirtyMinutes" xml:space="preserve">
+    <value>30 minutes</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CertificateChanged" xml:space="preserve">
+    <value>The TLS certificate changed for {0}.
+Trusted SHA-256  {1}
+Received SHA-256  {2}
+After verifying the new certificate independently, remove this pin to reconnect:
+{3}</value>
+  </data>
+  <data name="CertificateStoreBusy" xml:space="preserve">
+    <value>The TLS certificate store is busy.</value>
+  </data>
+  <data name="ClearAllCache" xml:space="preserve">
+    <value>Clear all</value>
+  </data>
+  <data name="ClearCachedMedia" xml:space="preserve">
+    <value>Clear media</value>
+  </data>
+  <data name="ClearCachedPages" xml:space="preserve">
+    <value>Clear pages</value>
+  </data>
+  <data name="ClearCacheImmediate" xml:space="preserve">
+    <value>Clearing takes effect immediately.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Clear history</value>
+  </data>
+  <data name="ClearHistoryError" xml:space="preserve">
+    <value>Could not clear browsing history.
+
+{0}</value>
+  </data>
+  <data name="ClearPeriod" xml:space="preserve">
+    <value>Time range to clear</value>
+  </data>
+  <data name="ClientCertificateRequired" xml:space="preserve">
+    <value>This capsule requires a client certificate.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="CloseTab" xml:space="preserve">
+    <value>Close tab</value>
+  </data>
+  <data name="ConfirmClear" xml:space="preserve">
+    <value>Clear browsing history?
+
+Time range: {0}</value>
+  </data>
+  <data name="ConfirmWebLink" xml:space="preserve">
+    <value>Open this address in the Windows web browser?
+
+{0}</value>
+  </data>
+  <data name="ConnectError" xml:space="preserve">
+    <value>Could not connect to {0}:{1}.</value>
+  </data>
+  <data name="ConnectTimeout" xml:space="preserve">
+    <value>The connection timed out.</value>
+  </data>
+  <data name="DateTime" xml:space="preserve">
+    <value>Date and time</value>
+  </data>
+  <data name="DefaultFont" xml:space="preserve">
+    <value>Default (Tahoma)</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="DownloadBytes" xml:space="preserve">
+    <value>{0:N0} bytes</value>
+  </data>
+  <data name="EmptyLink" xml:space="preserve">
+    <value>The link has no address.</value>
+  </data>
+  <data name="EnterInput" xml:space="preserve">
+    <value>Enter input…</value>
+  </data>
+  <data name="Forward" xml:space="preserve">
+    <value>Forward</value>
+  </data>
+  <data name="GeminiAddressTooLong" xml:space="preserve">
+    <value>A Gemini address may contain at most 1024 bytes.</value>
+  </data>
+  <data name="GeminiProject" xml:space="preserve">
+    <value>Gemini Project</value>
+  </data>
+  <data name="Go" xml:space="preserve">
+    <value>Go</value>
+  </data>
+  <data name="GopherSearch" xml:space="preserve">
+    <value>Gopher search</value>
+  </data>
+  <data name="GopherSingleLine" xml:space="preserve">
+    <value>Gopher search terms must fit on one line.</value>
+  </data>
+  <data name="GopherTooLarge" xml:space="preserve">
+    <value>The Gopher response is too large.</value>
+  </data>
+  <data name="HeaderControlCharacter" xml:space="preserve">
+    <value>The server sent a control character in its header.</value>
+  </data>
+  <data name="HeaderRequiresCrLf" xml:space="preserve">
+    <value>The response header must end with CRLF.</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="HelpUnavailable" xml:space="preserve">
+    <value>Could not open Help. Check that Windows HTML Help is available and the help file exists:
+{0}</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>Browsing history</value>
+  </data>
+  <data name="HistoryBusy" xml:space="preserve">
+    <value>The history file is busy.</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="HomePrompt" xml:space="preserve">
+    <value>Enter an address or open a site.</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="ImagesAsLinks" xml:space="preserve">
+    <value>As links</value>
+  </data>
+  <data name="ImagesInline" xml:space="preserve">
+    <value>Inline</value>
+  </data>
+  <data name="InputRequested" xml:space="preserve">
+    <value>Input requested</value>
+  </data>
+  <data name="InvalidAddress" xml:space="preserve">
+    <value>Enter a full address, such as gemini://geminiprotocol.net/.</value>
+  </data>
+  <data name="InvalidEscape" xml:space="preserve">
+    <value>Invalid percent escape in the address.</value>
+  </data>
+  <data name="InvalidGeminiHeader" xml:space="preserve">
+    <value>Invalid Gemini response header.</value>
+  </data>
+  <data name="InvalidGopherSelector" xml:space="preserve">
+    <value>Invalid Gopher selector or search query.</value>
+  </data>
+  <data name="InvalidInternationalHost" xml:space="preserve">
+    <value>Invalid international hostname.</value>
+  </data>
+  <data name="InvalidMediaType" xml:space="preserve">
+    <value>Invalid media type in the response.</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>The port must be greater than zero.</value>
+  </data>
+  <data name="InvalidProtocolHeader" xml:space="preserve">
+    <value>Invalid {0} response header.</value>
+  </data>
+  <data name="InvalidSpartanHeader" xml:space="preserve">
+    <value>Invalid Spartan response header.</value>
+  </data>
+  <data name="InvalidSpartanStatus" xml:space="preserve">
+    <value>Invalid Spartan status code.</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Interface language</value>
+  </data>
+  <data name="LanguageRestart" xml:space="preserve">
+    <value>Language changes take effect the next time you start Cofiteria.</value>
+  </data>
+  <data name="LastDay" xml:space="preserve">
+    <value>Last 24 hours</value>
+  </data>
+  <data name="LastHour" xml:space="preserve">
+    <value>Last hour</value>
+  </data>
+  <data name="LastMonth" xml:space="preserve">
+    <value>Last 30 days</value>
+  </data>
+  <data name="LastWeek" xml:space="preserve">
+    <value>Last 7 days</value>
+  </data>
+  <data name="LinkColor" xml:space="preserve">
+    <value>Link color…</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Loading…</value>
+  </data>
+  <data name="LoadingCancelled" xml:space="preserve">
+    <value>Loading was cancelled.</value>
+  </data>
+  <data name="LoadingImages" xml:space="preserve">
+    <value>Loading images…</value>
+  </data>
+  <data name="MainFont" xml:space="preserve">
+    <value>Main font</value>
+  </data>
+  <data name="MissingGeminiMetadata" xml:space="preserve">
+    <value>The Gemini response is missing its metadata.</value>
+  </data>
+  <data name="MissingOpenSsl" xml:space="preserve">
+    <value>TLS requires the x86 libssl-3.dll and libcrypto-3.dll next to Cofiteria.exe.</value>
+  </data>
+  <data name="MissingResponseHeader" xml:space="preserve">
+    <value>The server closed before sending a response header.</value>
+  </data>
+  <data name="NewTab" xml:space="preserve">
+    <value>New tab</value>
+  </data>
+  <data name="NewTabTip" xml:space="preserve">
+    <value>New tab (Ctrl+T)</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="OpenHistoryError" xml:space="preserve">
+    <value>Could not open browsing history.
+
+{0}</value>
+  </data>
+  <data name="OpenWebLink" xml:space="preserve">
+    <value>Open web link</value>
+  </data>
+  <data name="PageContent" xml:space="preserve">
+    <value>Page content</value>
+  </data>
+  <data name="PageUnavailable" xml:space="preserve">
+    <value>Page unavailable</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="Redirect" xml:space="preserve">
+    <value>Redirect</value>
+  </data>
+  <data name="RedirectTarget" xml:space="preserve">
+    <value>The server redirected to:</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>Reload</value>
+  </data>
+  <data name="RemoveBookmark" xml:space="preserve">
+    <value>Remove bookmark</value>
+  </data>
+  <data name="RemoveFromBar" xml:space="preserve">
+    <value>Remove from bar</value>
+  </data>
+  <data name="RequestTimeout" xml:space="preserve">
+    <value>The request exceeded its time limit.</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="ResponseTooLarge" xml:space="preserve">
+    <value>The response exceeds the browser’s size limit.</value>
+  </data>
+  <data name="SampleLink" xml:space="preserve">
+    <value>Sample link</value>
+  </data>
+  <data name="SamplePage" xml:space="preserve">
+    <value>Sample page</value>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>This is how page text will look.</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="SaveFile" xml:space="preserve">
+    <value>Save file…</value>
+  </data>
+  <data name="SaveSettingsError" xml:space="preserve">
+    <value>Could not save settings.
+
+{0}</value>
+  </data>
+  <data name="SaveVisitError" xml:space="preserve">
+    <value>Could not save the visit. {0}</value>
+  </data>
+  <data name="SavedBookmarks" xml:space="preserve">
+    <value>Saved bookmarks</value>
+  </data>
+  <data name="SearchTerms" xml:space="preserve">
+    <value>Search terms</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="ServerLineTooLong" xml:space="preserve">
+    <value>The server sent a line that is too long.</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SiteInput" xml:space="preserve">
+    <value>Site input</value>
+  </data>
+  <data name="SpartanHeaderAscii" xml:space="preserve">
+    <value>The Spartan response header must be ASCII.</value>
+  </data>
+  <data name="SpartanProtocol" xml:space="preserve">
+    <value>Spartan protocol</value>
+  </data>
+  <data name="SpartanRedirectPath" xml:space="preserve">
+    <value>A Spartan redirect must be an absolute path.</value>
+  </data>
+  <data name="SpartanRedirectServer" xml:space="preserve">
+    <value>A Spartan redirect must stay on the same server.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Stopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="TextColor" xml:space="preserve">
+    <value>Text color…</value>
+  </data>
+  <data name="TooManyRedirects" xml:space="preserve">
+    <value>The server sent too many redirects.</value>
+  </data>
+  <data name="UnsupportedEncoding" xml:space="preserve">
+    <value>Unsupported text encoding.</value>
+  </data>
+  <data name="UnsupportedProtocol" xml:space="preserve">
+    <value>This address uses an unsupported protocol.</value>
+  </data>
+  <data name="Visits" xml:space="preserve">
+    <value>Visits</value>
+  </data>
+  <data name="WrongOpenSslArchitecture" xml:space="preserve">
+    <value>The installed OpenSSL DLLs must be built for x86.</value>
+  </data>
+  <data name="WrongOpenSslVersion" xml:space="preserve">
+    <value>The installed DLLs do not provide the required OpenSSL 3.x APIs.</value>
+  </data>
+</root>

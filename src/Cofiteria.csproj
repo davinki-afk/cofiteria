@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FC1FFBE4-052F-4907-9EEA-2CE253C58467}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Cofiteria</RootNamespace>
+    <AssemblyName>Cofiteria</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodePage>65001</CodePage>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Compile Include="Address.cs" />
+    <Compile Include="BookmarksDialog.cs" />
+    <Compile Include="BrowserHelp.cs" />
+    <Compile Include="BrowserForm.cs" />
+    <Compile Include="BrowsingHistory.cs" />
+    <Compile Include="TangoWindow.cs" />
+    <Compile Include="BrowserIcons.cs" />
+    <Compile Include="BrowserTabs.cs" />
+    <Compile Include="ChromeBand.cs" />
+    <Compile Include="CertificatePins.cs" />
+    <Compile Include="DocumentView.cs" />
+    <Compile Include="DownloadFileName.cs" />
+    <Compile Include="Gopher.cs" />
+    <Compile Include="HistoryDialog.cs" />
+    <Compile Include="ResponseCache.cs" />
+    <Compile Include="Localizer.cs" />
+    <Compile Include="Page.cs" />
+    <Compile Include="PageAppearance.cs" />
+    <Compile Include="PageImage.cs" />
+    <Compile Include="PageLoader.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="SettingsDialog.cs" />
+    <Compile Include="Wire.cs" />
+    <None Include="App.config" />
+    <Content Include="help\Cofiteria.be.chm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="help\Cofiteria.en.chm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="help\Cofiteria.kk.chm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="help\Cofiteria.ru.chm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="help\Cofiteria.uk.chm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="lang\*.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="lang\en.resx">
+      <LogicalName>Cofiteria.lang.en.resources</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\arrow-180.png">
+      <LogicalName>Cofiteria.Icons.arrow-180.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\arrow.png">
+      <LogicalName>Cofiteria.Icons.arrow.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\arrow-circle-double-135.png">
+      <LogicalName>Cofiteria.Icons.arrow-circle-double-135.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\go.png">
+      <LogicalName>Cofiteria.Icons.go.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\cup.png">
+      <LogicalName>Cofiteria.Icons.cup.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\cross.png">
+      <LogicalName>Cofiteria.Icons.cross.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\plus.png">
+      <LogicalName>Cofiteria.Icons.plus.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\folder-horizontal.png">
+      <LogicalName>Cofiteria.Icons.folder-horizontal.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\star-empty.png">
+      <LogicalName>Cofiteria.Icons.star-empty.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\icon\star.png">
+      <LogicalName>Cofiteria.Icons.star.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Bottom.png">
+      <LogicalName>Cofiteria.TangoFrame.Bottom.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Button.png">
+      <LogicalName>Cofiteria.TangoFrame.Button.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Caption.png">
+      <LogicalName>Cofiteria.TangoFrame.Caption.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Close.png">
+      <LogicalName>Cofiteria.TangoFrame.Close.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\CloseButton.png">
+      <LogicalName>Cofiteria.TangoFrame.CloseButton.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Left.png">
+      <LogicalName>Cofiteria.TangoFrame.Left.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Maximize.png">
+      <LogicalName>Cofiteria.TangoFrame.Maximize.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Maximized.png">
+      <LogicalName>Cofiteria.TangoFrame.Maximized.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Minimize.png">
+      <LogicalName>Cofiteria.TangoFrame.Minimize.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Restore.png">
+      <LogicalName>Cofiteria.TangoFrame.Restore.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TangoFrame\Right.png">
+      <LogicalName>Cofiteria.TangoFrame.Right.png</LogicalName>
+    </EmbeddedResource>
+    <ProjectReference Include="..\LegacyTls13\LegacyTls13\LegacyTls13.csproj">
+      <Project>{64D72150-85B9-4A46-9A24-0C0E20E93C27}</Project>
+      <Name>LegacyTls13</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

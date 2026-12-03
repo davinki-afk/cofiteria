@@ -1,0 +1,70 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Protocols</title>
+  <link rel="stylesheet" type="text/css" href="../help.css">
+</head>
+<body>
+<h1>Protocols</h1>
+<p>Enter the full address in the Cofiteria address bar. If the server uses a different port, put it after the hostname, as in <code>nex://example.org:1901/</code>.</p>
+
+<h2>Compare protocols</h2>
+<table class="protocol-comparison">
+  <tr><th scope="col">Protocol</th><th scope="col">Transport</th><th scope="col">Start of response</th></tr>
+  <tr><th scope="row">Gemini</th><td>TLS</td><td>Two-digit status and metadata</td></tr>
+  <tr><th scope="row">Gopher</th><td>TCP</td><td>Menu or file content</td></tr>
+  <tr><th scope="row">Spartan</th><td>TCP</td><td>One-digit status and metadata</td></tr>
+  <tr><th scope="row">Finger</th><td>TCP</td><td>Text only</td></tr>
+  <tr><th scope="row">Text</th><td>TCP / TLS</td><td>Two-digit status and metadata</td></tr>
+  <tr><th scope="row">Nex</th><td>TCP</td><td>Data only</td></tr>
+  <tr><th scope="row">Scroll</th><td>TLS</td><td>Two-digit status and document fields</td></tr>
+</table>
+<p>In the table, TCP means an unencrypted connection, while TLS encrypts the connection over TCP. A MIME type identifies the format of the content, such as <code>text/plain</code> for plain text.</p>
+
+<h2>Gemini</h2>
+<p><code>gemini://geminiprotocol.net/</code> | Default port <code>1965</code></p>
+<p>Opens capsules with Gemtext documents, links, and files. Sites can ask for input.</p>
+<p>The client sends an absolute URL of up to 1024 bytes. <code>20</code> supplies a MIME type and the content, <code>3x</code> points to a redirect, and <code>4x</code> and <code>5x</code> signal temporary and permanent failures. <code>10</code> and <code>11</code> ask for normal and sensitive input. The browser submits the entered value in the URL query.</p>
+<p><a href="https://geminiprotocol.net/docs/protocol-specification.gmi">Specification Gemini</a></p>
+
+<h2>Gopher</h2>
+<p><code>gopher://gopher.floodgap.com/</code> | Default port <code>70</code></p>
+<p>Opens menus, text, and files. Selecting a search item opens an input prompt.</p>
+<p>The client sends a resource selector. For searches, it adds a tab and the search term. Each menu entry carries a type, label, selector, host, and port. For example, type <code>0</code> means text, <code>1</code> means menu, and <code>7</code> means search.</p>
+<p><a href="https://www.rfc-editor.org/rfc/rfc1436">Specification Gopher</a></p>
+
+<h2>Spartan</h2>
+<p><code>spartan://spartan.mozz.us/</code> | Default port <code>300</code></p>
+<p>Opens Gemtext pages and files. Sites can provide links that open an input prompt.</p>
+<p>The request contains the host, absolute path, and data length in bytes, followed by the data if present. <code>2</code> means success, <code>3</code> redirects to a path on the same server, <code>4</code> means a client error, and <code>5</code> means a server error. The protocol accepts arbitrary request bytes. Cofiteria opens a text input box for Gemtext links prefixed with <code>=:</code>.</p>
+<p><a href="https://github.com/michael-lazar/spartan/blob/main/public/specification.gmi">Specification Spartan</a></p>
+
+<h2>Finger</h2>
+<p>Default port <code>79</code></p>
+<p>Looks up a user. Use <code>finger://mozz.us/michael</code> or <code>finger://michael@mozz.us</code>. Open <code>finger://mozz.us/</code> to request a user list if the server provides one.</p>
+<p>The client sends a username or a blank line. The server replies with text and decides what information to include. It can report the user's name, login status, or a published note. The reply has no status code.</p>
+<p><a href="https://www.rfc-editor.org/rfc/rfc1288">Specification Finger</a></p>
+
+<h2>Text</h2>
+<p><code>text://txt.textprotocol.org/</code> | Default port <code>1961</code></p>
+<p>Opens text with links and files, and follows redirects. The default connection uses plain TCP. Specify port <code>1965</code> to use TLS.</p>
+<p>The client sends a full URL. <code>20</code> supplies a MIME type, <code>30</code> supplies a redirect target, and <code>40</code> signals an error. A line prefixed with <code>=&gt;</code> defines a link in plain text. Cofiteria connects directly over TCP and TLS.</p>
+<p><a href="https://textprotocol.org/">Specification Text</a></p>
+
+<h2>Nex</h2>
+<p><code>nex://nightfall.city/</code> | Default port <code>1900</code></p>
+<p>Opens directory listings with relative links. Cofiteria uses a document's file extension to decide whether to display or download it.</p>
+<p>The client sends only the path. An empty path or one ending in a slash denotes a directory. The response ends when the connection closes and carries no status code or MIME metadata. Directory lines prefixed with <code>=&gt;</code> can point to nearby documents or to other servers.</p>
+<p><a href="https://nightfall.city/nex/info/specification.txt">Specification Nex</a></p>
+
+<h2>Scroll</h2>
+<p><code>scroll://example.org/</code> | Default port <code>5699</code></p>
+<p>Displays basic Scrolltext formatting and shows the author and dates when the server supplies them. Cofiteria requests the interface language with English as a fallback. Replace <code>example.org</code> in the example with a Scroll server hostname.</p>
+<p>The client sends an absolute URL and a comma-separated language list. On success, the second digit in <code>2x</code> gives the Universal Decimal Classification category. The MIME type line is followed by separate lines for the author, publication date, and modification date. The protocol can also request an abstract by adding <code>+</code> before the language list. Cofiteria requests the full document.</p>
+<p><a href="https://github.com/michael-lazar/smolnet-portal/blob/main/docs/scroll_spec.txt">Specification Scroll</a></p>
+
+<h2>TLS and certificates</h2>
+<p>Gemini and Scroll use TLS. On the first connection, Cofiteria checks the certificate name and validity dates, then remembers its fingerprint for that server and port. If the fingerprint changes, Cofiteria blocks the load. When a Gemini or Scroll site requires a client certificate, the browser displays a message.</p>
+</body>
+</html>

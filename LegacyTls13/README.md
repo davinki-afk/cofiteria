@@ -2,7 +2,7 @@
 
 TLS 1.3-only synchronous client stream for **.NET Framework 4.0**, backed by **OpenSSL 3.x** through P/Invoke.
 
-SmallWeb Browser uses the same stream through `Tls13Stream.AuthenticatePeer`. That entry point takes ownership of an already connected socket and negotiates TLS 1.2 or 1.3. It checks the peer certificate's name and dates, then calls the supplied SHA-256 fingerprint validator before returning the stream. The caller must authenticate the fingerprint and throw on failure. The browser checks a persistent pin for each host and port.
+Cofiteria uses the same stream through `Tls13Stream.AuthenticatePeer`. That entry point takes ownership of an already connected socket and negotiates TLS 1.2 or 1.3. It checks the peer certificate's name and dates, then calls the supplied SHA-256 fingerprint validator before returning the stream. The caller must authenticate the fingerprint and throw on failure. The browser checks a persistent pin for each host and port.
 
 ## Build
 

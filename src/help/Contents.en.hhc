@@ -1,0 +1,26 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+</head>
+<body>
+<ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Using the browser">
+    <param name="Local" value="en/intro.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Protocols">
+    <param name="Local" value="en/protocols.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Settings">
+    <param name="Local" value="en/settings.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Data storage">
+    <param name="Local" value="en/storage.html">
+  </object></li>
+</ul>
+</body>
+</html>

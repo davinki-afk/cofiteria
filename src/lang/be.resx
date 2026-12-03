@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddBookmark" xml:space="preserve">
+    <value>Дадаць закладку</value>
+  </data>
+  <data name="AddToBar" xml:space="preserve">
+    <value>Дадаць на панэль</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Адрас</value>
+  </data>
+  <data name="AllCacheCleared" xml:space="preserve">
+    <value>Увесь кэш ачышчаны.</value>
+  </data>
+  <data name="AllFiles" xml:space="preserve">
+    <value>Усе файлы (*.*)</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>Увесь час</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Афармленне</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="BackgroundColor" xml:space="preserve">
+    <value>Колер фону…</value>
+  </data>
+  <data name="Bookmarks" xml:space="preserve">
+    <value>Закладкі</value>
+  </data>
+  <data name="BookmarksBar" xml:space="preserve">
+    <value>Панэль закладак</value>
+  </data>
+  <data name="BrowserMenu" xml:space="preserve">
+    <value>Меню браўзера</value>
+  </data>
+  <data name="Cache" xml:space="preserve">
+    <value>Кэш</value>
+  </data>
+  <data name="CacheDisabled" xml:space="preserve">
+    <value>Адключана</value>
+  </data>
+  <data name="CachedMediaCleared" xml:space="preserve">
+    <value>Кэш медыя ачышчаны.</value>
+  </data>
+  <data name="CachedPagesCleared" xml:space="preserve">
+    <value>Кэш старонак ачышчаны.</value>
+  </data>
+  <data name="CacheFifteenMinutes" xml:space="preserve">
+    <value>15 хвілін</value>
+  </data>
+  <data name="CacheFiveMinutes" xml:space="preserve">
+    <value>5 хвілін</value>
+  </data>
+  <data name="CacheLifetime" xml:space="preserve">
+    <value>Тэрмін захоўвання</value>
+  </data>
+  <data name="CacheOneDay" xml:space="preserve">
+    <value>24 гадзіны</value>
+  </data>
+  <data name="CacheOneHour" xml:space="preserve">
+    <value>1 гадзіна</value>
+  </data>
+  <data name="CacheOneMinute" xml:space="preserve">
+    <value>1 хвіліна</value>
+  </data>
+  <data name="CacheSession" xml:space="preserve">
+    <value>Да закрыцця браўзера</value>
+  </data>
+  <data name="CacheThirtyMinutes" xml:space="preserve">
+    <value>30 хвілін</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасаваць</value>
+  </data>
+  <data name="CertificateChanged" xml:space="preserve">
+    <value>Сертыфікат TLS для {0} змяніўся.
+Давераны SHA-256  {1}
+Атрыманы SHA-256  {2}
+Пасля незалежнай праверкі новага сертыфіката выдаліце гэты файл, каб падлучыцца зноў:
+{3}</value>
+  </data>
+  <data name="CertificateStoreBusy" xml:space="preserve">
+    <value>Сховішча сертыфікатаў TLS занятае.</value>
+  </data>
+  <data name="ClearAllCache" xml:space="preserve">
+    <value>Ачысціць усё</value>
+  </data>
+  <data name="ClearCachedMedia" xml:space="preserve">
+    <value>Ачысціць медыя</value>
+  </data>
+  <data name="ClearCachedPages" xml:space="preserve">
+    <value>Ачысціць старонкі</value>
+  </data>
+  <data name="ClearCacheImmediate" xml:space="preserve">
+    <value>Ачыстка дзейнічае адразу.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Ачысціць гісторыю</value>
+  </data>
+  <data name="ClearHistoryError" xml:space="preserve">
+    <value>Не ўдалося ачысціць гісторыю.
+
+{0}</value>
+  </data>
+  <data name="ClearPeriod" xml:space="preserve">
+    <value>Перыяд ачысткі</value>
+  </data>
+  <data name="ClientCertificateRequired" xml:space="preserve">
+    <value>Для гэтай капсулы патрэбны кліенцкі сертыфікат.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрыць</value>
+  </data>
+  <data name="CloseTab" xml:space="preserve">
+    <value>Закрыць укладку</value>
+  </data>
+  <data name="ConfirmClear" xml:space="preserve">
+    <value>Ачысціць гісторыю прагляду?
+
+Перыяд: {0}</value>
+  </data>
+  <data name="ConfirmWebLink" xml:space="preserve">
+    <value>Адкрыць гэты адрас у вэб-браўзеры Windows?
+
+{0}</value>
+  </data>
+  <data name="ConnectError" xml:space="preserve">
+    <value>Не ўдалося падлучыцца да {0}:{1}.</value>
+  </data>
+  <data name="ConnectTimeout" xml:space="preserve">
+    <value>Час чакання злучэння скончыўся.</value>
+  </data>
+  <data name="DateTime" xml:space="preserve">
+    <value>Дата і час</value>
+  </data>
+  <data name="DefaultFont" xml:space="preserve">
+    <value>Прадвызначаны (Tahoma)</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Выдаліць</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Загрузка файла</value>
+  </data>
+  <data name="DownloadBytes" xml:space="preserve">
+    <value>Байтаў: {0:N0}</value>
+  </data>
+  <data name="EmptyLink" xml:space="preserve">
+    <value>У спасылкі няма адраса.</value>
+  </data>
+  <data name="EnterInput" xml:space="preserve">
+    <value>Увесці даныя…</value>
+  </data>
+  <data name="Forward" xml:space="preserve">
+    <value>Наперад</value>
+  </data>
+  <data name="GeminiAddressTooLong" xml:space="preserve">
+    <value>Адрас Gemini не можа перавышаць 1024 байты.</value>
+  </data>
+  <data name="GeminiProject" xml:space="preserve">
+    <value>Праект Gemini</value>
+  </data>
+  <data name="Go" xml:space="preserve">
+    <value>Перайсці</value>
+  </data>
+  <data name="GopherSearch" xml:space="preserve">
+    <value>Пошук у Gopher</value>
+  </data>
+  <data name="GopherSingleLine" xml:space="preserve">
+    <value>Пошукавы запыт Gopher мусіць быць у адным радку.</value>
+  </data>
+  <data name="GopherTooLarge" xml:space="preserve">
+    <value>Адказ Gopher занадта вялікі.</value>
+  </data>
+  <data name="HeaderControlCharacter" xml:space="preserve">
+    <value>Сервер даслаў кіравальны сімвал у загалоўку.</value>
+  </data>
+  <data name="HeaderRequiresCrLf" xml:space="preserve">
+    <value>Загаловак адказу мусіць заканчвацца CRLF.</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Даведка</value>
+  </data>
+  <data name="HelpUnavailable" xml:space="preserve">
+    <value>Не ўдалося адкрыць даведку. Праверце, ці даступная HTML Help у Windows і ці ёсць файл даведкі:
+{0}</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>Гісторыя прагляду</value>
+  </data>
+  <data name="HistoryBusy" xml:space="preserve">
+    <value>Файл гісторыі заняты.</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>На галоўную</value>
+  </data>
+  <data name="HomePrompt" xml:space="preserve">
+    <value>Увядзіце адрас або адкрыйце сайт.</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>Выявы</value>
+  </data>
+  <data name="ImagesAsLinks" xml:space="preserve">
+    <value>Спасылкамі</value>
+  </data>
+  <data name="ImagesInline" xml:space="preserve">
+    <value>На старонцы</value>
+  </data>
+  <data name="InputRequested" xml:space="preserve">
+    <value>Патрабуецца ўвод</value>
+  </data>
+  <data name="InvalidAddress" xml:space="preserve">
+    <value>Увядзіце поўны адрас, напрыклад gemini://geminiprotocol.net/.</value>
+  </data>
+  <data name="InvalidEscape" xml:space="preserve">
+    <value>Памылковая паслядоўнасць са знакам працэнта ў адрасе.</value>
+  </data>
+  <data name="InvalidGeminiHeader" xml:space="preserve">
+    <value>Памылковы загаловак адказу Gemini.</value>
+  </data>
+  <data name="InvalidGopherSelector" xml:space="preserve">
+    <value>Памылковы селектар або пошукавы запыт Gopher.</value>
+  </data>
+  <data name="InvalidInternationalHost" xml:space="preserve">
+    <value>Недапушчальнае інтэрнацыяналізаванае імя хоста.</value>
+  </data>
+  <data name="InvalidMediaType" xml:space="preserve">
+    <value>Памылковы тып змесціва ў адказе.</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>Нумар порта мусіць быць большы за нуль.</value>
+  </data>
+  <data name="InvalidProtocolHeader" xml:space="preserve">
+    <value>Недапушчальны загаловак адказу {0}.</value>
+  </data>
+  <data name="InvalidSpartanHeader" xml:space="preserve">
+    <value>Памылковы загаловак адказу Spartan.</value>
+  </data>
+  <data name="InvalidSpartanStatus" xml:space="preserve">
+    <value>Недапушчальны код стану Spartan.</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Мова інтэрфейсу</value>
+  </data>
+  <data name="LanguageRestart" xml:space="preserve">
+    <value>Мова зменіцца пры наступным запуску Cofiteria.</value>
+  </data>
+  <data name="LastDay" xml:space="preserve">
+    <value>Апошнія 24 гадзіны</value>
+  </data>
+  <data name="LastHour" xml:space="preserve">
+    <value>Апошняя гадзіна</value>
+  </data>
+  <data name="LastMonth" xml:space="preserve">
+    <value>Апошнія 30 дзён</value>
+  </data>
+  <data name="LastWeek" xml:space="preserve">
+    <value>Апошнія 7 дзён</value>
+  </data>
+  <data name="LinkColor" xml:space="preserve">
+    <value>Колер спасылак…</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Загрузка…</value>
+  </data>
+  <data name="LoadingCancelled" xml:space="preserve">
+    <value>Загрузка скасавана.</value>
+  </data>
+  <data name="LoadingImages" xml:space="preserve">
+    <value>Загрузка выяў…</value>
+  </data>
+  <data name="MainFont" xml:space="preserve">
+    <value>Асноўны шрыфт</value>
+  </data>
+  <data name="MissingGeminiMetadata" xml:space="preserve">
+    <value>У адказе Gemini няма метаданых.</value>
+  </data>
+  <data name="MissingOpenSsl" xml:space="preserve">
+    <value>Для TLS побач з Cofiteria.exe патрэбныя файлы libssl-3.dll і libcrypto-3.dll (x86).</value>
+  </data>
+  <data name="MissingResponseHeader" xml:space="preserve">
+    <value>Сервер закрыў злучэнне да адпраўкі загалоўка адказу.</value>
+  </data>
+  <data name="NewTab" xml:space="preserve">
+    <value>Новая ўкладка</value>
+  </data>
+  <data name="NewTabTip" xml:space="preserve">
+    <value>Новая ўкладка (Ctrl+T)</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Адкрыць</value>
+  </data>
+  <data name="OpenHistoryError" xml:space="preserve">
+    <value>Не ўдалося адкрыць гісторыю.
+
+{0}</value>
+  </data>
+  <data name="OpenWebLink" xml:space="preserve">
+    <value>Адкрыццё вэб-спасылкі</value>
+  </data>
+  <data name="PageContent" xml:space="preserve">
+    <value>Змесціва старонкі</value>
+  </data>
+  <data name="PageUnavailable" xml:space="preserve">
+    <value>Старонка недаступная</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Перыяд</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Папярэдні прагляд</value>
+  </data>
+  <data name="Redirect" xml:space="preserve">
+    <value>Перанакіраванне</value>
+  </data>
+  <data name="RedirectTarget" xml:space="preserve">
+    <value>Сервер перанакіраваў на адрас:</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>Абнавіць</value>
+  </data>
+  <data name="RemoveBookmark" xml:space="preserve">
+    <value>Выдаліць закладку</value>
+  </data>
+  <data name="RemoveFromBar" xml:space="preserve">
+    <value>Прыбраць з панэлі</value>
+  </data>
+  <data name="RequestTimeout" xml:space="preserve">
+    <value>Час чакання запыту скончыўся.</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Скінуць</value>
+  </data>
+  <data name="ResponseTooLarge" xml:space="preserve">
+    <value>Памер адказу перавышае абмежаванне браўзера.</value>
+  </data>
+  <data name="SampleLink" xml:space="preserve">
+    <value>Прыклад спасылкі</value>
+  </data>
+  <data name="SamplePage" xml:space="preserve">
+    <value>Прыклад старонкі</value>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>Так будзе выглядаць тэкст старонкі.</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Захаваць</value>
+  </data>
+  <data name="SaveFile" xml:space="preserve">
+    <value>Захаваць файл…</value>
+  </data>
+  <data name="SaveSettingsError" xml:space="preserve">
+    <value>Не ўдалося захаваць налады.
+
+{0}</value>
+  </data>
+  <data name="SaveVisitError" xml:space="preserve">
+    <value>Не ўдалося захаваць наведванне. {0}</value>
+  </data>
+  <data name="SavedBookmarks" xml:space="preserve">
+    <value>Захаваныя закладкі</value>
+  </data>
+  <data name="SearchTerms" xml:space="preserve">
+    <value>Пошукавы запыт</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Адправіць</value>
+  </data>
+  <data name="ServerLineTooLong" xml:space="preserve">
+    <value>Сервер даслаў занадта доўгі радок.</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Налады</value>
+  </data>
+  <data name="SiteInput" xml:space="preserve">
+    <value>Увод даных для сайта</value>
+  </data>
+  <data name="SpartanHeaderAscii" xml:space="preserve">
+    <value>Загаловак адказу Spartan мусіць быць у кадзіроўцы ASCII.</value>
+  </data>
+  <data name="SpartanProtocol" xml:space="preserve">
+    <value>Пратакол Spartan</value>
+  </data>
+  <data name="SpartanRedirectPath" xml:space="preserve">
+    <value>Перанакіраванне Spartan мусіць указваць абсалютны шлях.</value>
+  </data>
+  <data name="SpartanRedirectServer" xml:space="preserve">
+    <value>Перанакіраванне Spartan мусіць весці на той жа сервер.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Спыніць</value>
+  </data>
+  <data name="Stopped" xml:space="preserve">
+    <value>Спынена</value>
+  </data>
+  <data name="TextColor" xml:space="preserve">
+    <value>Колер тэксту…</value>
+  </data>
+  <data name="TooManyRedirects" xml:space="preserve">
+    <value>Сервер даслаў зашмат перанакіраванняў.</value>
+  </data>
+  <data name="UnsupportedEncoding" xml:space="preserve">
+    <value>Кадзіроўка тэксту не падтрымліваецца.</value>
+  </data>
+  <data name="UnsupportedProtocol" xml:space="preserve">
+    <value>У адрасе пазначаны пратакол, які не падтрымліваецца.</value>
+  </data>
+  <data name="Visits" xml:space="preserve">
+    <value>Наведванні</value>
+  </data>
+  <data name="WrongOpenSslArchitecture" xml:space="preserve">
+    <value>Усталяваныя бібліятэкі OpenSSL мусяць быць сабраныя для x86.</value>
+  </data>
+  <data name="WrongOpenSslVersion" xml:space="preserve">
+    <value>Ва ўсталяваных бібліятэках няма патрэбных API OpenSSL 3.x.</value>
+  </data>
+</root>

@@ -1,0 +1,14 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=Cofiteria.uk.chm
+Contents file=Contents.uk.hhc
+Default topic=uk/intro.html
+Language=0x422 Ukrainian
+Title=Cofiteria
+
+[FILES]
+uk/intro.html
+uk/protocols.html
+uk/settings.html
+uk/storage.html
+help.css

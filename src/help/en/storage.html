@@ -1,0 +1,27 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Cofiteria data storage</title>
+  <link rel="stylesheet" type="text/css" href="../help.css">
+</head>
+<body>
+<h1>Data storage</h1>
+<p>Cofiteria keeps its persistent data in the <code>SmallWebBrowser</code> folder in the current Windows user's local application data. On Windows XP, go to <b>Start → Run</b> and enter the default path <code>%USERPROFILE%\Local Settings\Application Data\SmallWebBrowser</code>. On newer versions of Windows, use <code>%LOCALAPPDATA%\SmallWebBrowser</code>. The folder is created the first time Cofiteria writes to it.</p>
+<ul>
+  <li><b><code>appearance.txt</code></b> — font, colors, image display mode, language, and cache retention. Cofiteria updates the file when you click <b>Save</b> and reads it at startup.</li>
+  <li><b><code>history.tsv</code></b> — visited Gemini, Gopher, and Spartan addresses and their visit times (UTC in the file, local time in the history window). Cofiteria adds entries when it opens pages, including from the cache, and keeps them until they are removed through <b>Browsing history → Clear history</b>. Responses to sensitive Gemini input and Spartan requests carrying input are excluded from browsing history.</li>
+  <li><b><code>certificates\*.pin</code></b> — SHA-256 fingerprints of Gemini certificates. On the first connection, after checking the certificate name and validity period, Cofiteria records a fingerprint for the server and port. It uses this file on subsequent connections.</li>
+</ul>
+
+<h2>Data in memory</h2>
+<ul>
+  <li>Tabs, per-tab navigation history, bookmarks, and the bookmarks bar are kept in memory. Closing a tab removes its navigation history. Closing Cofiteria clears your tabs and bookmarks.</li>
+  <li>The page and image caches stay in memory until the retention time expires, entries are evicted, the cache is cleared, or Cofiteria closes. The retention setting is saved in <code>appearance.txt</code>.</li>
+  <li>A file offered for download remains in memory. Click <b>Save file…</b> to write it to the location you choose. It stays there after the browser closes.</li>
+</ul>
+
+<h2>If a Gemini certificate changes</h2>
+<p>Cofiteria blocks loading and shows the old and new fingerprints along with the path to the trust file. Verify the new fingerprint through an independent source. Once you have confirmed the change, delete only the specified <code>.pin</code> file and reopen the address so Cofiteria can record the new fingerprint.</p>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=Cofiteria.kk.chm
+Contents file=Contents.kk.hhc
+Default topic=kk/intro.html
+Language=0x419 Russian
+Title=Cofiteria
+
+[FILES]
+kk/intro.html
+kk/protocols.html
+kk/settings.html
+kk/storage.html
+help.css

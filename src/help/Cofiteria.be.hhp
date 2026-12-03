@@ -1,0 +1,14 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=Cofiteria.be.chm
+Contents file=Contents.be.hhc
+Default topic=be/intro.html
+Language=0x423 Belarusian
+Title=Cofiteria
+
+[FILES]
+be/intro.html
+be/protocols.html
+be/settings.html
+be/storage.html
+help.css

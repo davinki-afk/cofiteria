@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddBookmark" xml:space="preserve">
+    <value>Бетбелгі қосу</value>
+  </data>
+  <data name="AddToBar" xml:space="preserve">
+    <value>Тақтаға қосу</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Мекенжай</value>
+  </data>
+  <data name="AllCacheCleared" xml:space="preserve">
+    <value>Бүкіл кэш тазартылды.</value>
+  </data>
+  <data name="AllFiles" xml:space="preserve">
+    <value>Барлық файлдар (*.*)</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>Барлық уақыт</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Безендіру</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Артқа</value>
+  </data>
+  <data name="BackgroundColor" xml:space="preserve">
+    <value>Өң түсі…</value>
+  </data>
+  <data name="Bookmarks" xml:space="preserve">
+    <value>Бетбелгілер</value>
+  </data>
+  <data name="BookmarksBar" xml:space="preserve">
+    <value>Бетбелгілер тақтасы</value>
+  </data>
+  <data name="BrowserMenu" xml:space="preserve">
+    <value>Браузер мәзірі</value>
+  </data>
+  <data name="Cache" xml:space="preserve">
+    <value>Кэш</value>
+  </data>
+  <data name="CacheDisabled" xml:space="preserve">
+    <value>Өшірулі</value>
+  </data>
+  <data name="CachedMediaCleared" xml:space="preserve">
+    <value>Медиа кэші тазартылды.</value>
+  </data>
+  <data name="CachedPagesCleared" xml:space="preserve">
+    <value>Беттер кэші тазартылды.</value>
+  </data>
+  <data name="CacheFifteenMinutes" xml:space="preserve">
+    <value>15 минут</value>
+  </data>
+  <data name="CacheFiveMinutes" xml:space="preserve">
+    <value>5 минут</value>
+  </data>
+  <data name="CacheLifetime" xml:space="preserve">
+    <value>Сақтау мерзімі</value>
+  </data>
+  <data name="CacheOneDay" xml:space="preserve">
+    <value>24 сағат</value>
+  </data>
+  <data name="CacheOneHour" xml:space="preserve">
+    <value>1 сағат</value>
+  </data>
+  <data name="CacheOneMinute" xml:space="preserve">
+    <value>1 минут</value>
+  </data>
+  <data name="CacheSession" xml:space="preserve">
+    <value>Браузер жабылғанша</value>
+  </data>
+  <data name="CacheThirtyMinutes" xml:space="preserve">
+    <value>30 минут</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Бас тарту</value>
+  </data>
+  <data name="CertificateChanged" xml:space="preserve">
+    <value>{0} үшін TLS сертификаты өзгерді.
+Сенімді SHA-256  {1}
+Алынған SHA-256  {2}
+Жаңа сертификатты тәуелсіз тексергеннен кейін қайта қосылу үшін мына файлды жойыңыз:
+{3}</value>
+  </data>
+  <data name="CertificateStoreBusy" xml:space="preserve">
+    <value>TLS сертификаттар қоймасы бос емес.</value>
+  </data>
+  <data name="ClearAllCache" xml:space="preserve">
+    <value>Бәрін тазарту</value>
+  </data>
+  <data name="ClearCachedMedia" xml:space="preserve">
+    <value>Медианы тазарту</value>
+  </data>
+  <data name="ClearCachedPages" xml:space="preserve">
+    <value>Беттерді тазарту</value>
+  </data>
+  <data name="ClearCacheImmediate" xml:space="preserve">
+    <value>Кэш бірден тазартылады.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Тарихты тазалау</value>
+  </data>
+  <data name="ClearHistoryError" xml:space="preserve">
+    <value>Шолу тарихын тазалау мүмкін болмады.
+
+{0}</value>
+  </data>
+  <data name="ClearPeriod" xml:space="preserve">
+    <value>Тазалау кезеңі</value>
+  </data>
+  <data name="ClientCertificateRequired" xml:space="preserve">
+    <value>Бұл капсулаға клиент сертификаты қажет.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Жабу</value>
+  </data>
+  <data name="CloseTab" xml:space="preserve">
+    <value>Қойындыны жабу</value>
+  </data>
+  <data name="ConfirmClear" xml:space="preserve">
+    <value>Шолу тарихын тазалау керек пе?
+
+Кезең: {0}</value>
+  </data>
+  <data name="ConfirmWebLink" xml:space="preserve">
+    <value>Бұл мекенжайды Windows веб-браузерінде ашу керек пе?
+
+{0}</value>
+  </data>
+  <data name="ConnectError" xml:space="preserve">
+    <value>{0}:{1} мекенжайына қосылу мүмкін болмады.</value>
+  </data>
+  <data name="ConnectTimeout" xml:space="preserve">
+    <value>Қосылудың күту уақыты аяқталды.</value>
+  </data>
+  <data name="DateTime" xml:space="preserve">
+    <value>Күн мен уақыт</value>
+  </data>
+  <data name="DefaultFont" xml:space="preserve">
+    <value>Әдепкі (Tahoma)</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Жою</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Файлды жүктеу</value>
+  </data>
+  <data name="DownloadBytes" xml:space="preserve">
+    <value>{0:N0} байт</value>
+  </data>
+  <data name="EmptyLink" xml:space="preserve">
+    <value>Сілтеменің мекенжайы жоқ.</value>
+  </data>
+  <data name="EnterInput" xml:space="preserve">
+    <value>Дерек енгізу…</value>
+  </data>
+  <data name="Forward" xml:space="preserve">
+    <value>Алға</value>
+  </data>
+  <data name="GeminiAddressTooLong" xml:space="preserve">
+    <value>Gemini мекенжайының ең үлкен өлшемі — 1024 байт.</value>
+  </data>
+  <data name="GeminiProject" xml:space="preserve">
+    <value>Gemini жобасы</value>
+  </data>
+  <data name="Go" xml:space="preserve">
+    <value>Өту</value>
+  </data>
+  <data name="GopherSearch" xml:space="preserve">
+    <value>Gopher іздеуі</value>
+  </data>
+  <data name="GopherSingleLine" xml:space="preserve">
+    <value>Gopher іздеу сұрауы бір жолда болуы керек.</value>
+  </data>
+  <data name="GopherTooLarge" xml:space="preserve">
+    <value>Gopher жауабы тым үлкен.</value>
+  </data>
+  <data name="HeaderControlCharacter" xml:space="preserve">
+    <value>Сервер тақырыпта басқару таңбасын жіберді.</value>
+  </data>
+  <data name="HeaderRequiresCrLf" xml:space="preserve">
+    <value>Жауап тақырыбы CRLF таңбаларымен аяқталуы керек.</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Анықтама</value>
+  </data>
+  <data name="HelpUnavailable" xml:space="preserve">
+    <value>Анықтаманы ашу мүмкін болмады. Windows жүйесінде HTML Help қолжетімді екенін және анықтама файлы бар екенін тексеріңіз:
+{0}</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>Шолу тарихы</value>
+  </data>
+  <data name="HistoryBusy" xml:space="preserve">
+    <value>Тарих файлы бос емес.</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Басты бет</value>
+  </data>
+  <data name="HomePrompt" xml:space="preserve">
+    <value>Мекенжайды енгізіңіз немесе сайтты ашыңыз.</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>Суреттер</value>
+  </data>
+  <data name="ImagesAsLinks" xml:space="preserve">
+    <value>Сілтеме түрінде</value>
+  </data>
+  <data name="ImagesInline" xml:space="preserve">
+    <value>Бетте</value>
+  </data>
+  <data name="InputRequested" xml:space="preserve">
+    <value>Дерек енгізу қажет</value>
+  </data>
+  <data name="InvalidAddress" xml:space="preserve">
+    <value>Толық мекенжайды енгізіңіз, мысалы gemini://geminiprotocol.net/.</value>
+  </data>
+  <data name="InvalidEscape" xml:space="preserve">
+    <value>Мекенжайдағы пайызбен кодталған тізбек жарамсыз.</value>
+  </data>
+  <data name="InvalidGeminiHeader" xml:space="preserve">
+    <value>Gemini жауабының тақырыбы жарамсыз.</value>
+  </data>
+  <data name="InvalidGopherSelector" xml:space="preserve">
+    <value>Gopher селекторы немесе іздеу сұрауы жарамсыз.</value>
+  </data>
+  <data name="InvalidInternationalHost" xml:space="preserve">
+    <value>Интернационалдандырылған хост атауы жарамсыз.</value>
+  </data>
+  <data name="InvalidMediaType" xml:space="preserve">
+    <value>Жауаптағы мазмұн түрі жарамсыз.</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>Порт нөмірі нөлден үлкен болуы керек.</value>
+  </data>
+  <data name="InvalidProtocolHeader" xml:space="preserve">
+    <value>{0} жауабының тақырыбы жарамсыз.</value>
+  </data>
+  <data name="InvalidSpartanHeader" xml:space="preserve">
+    <value>Spartan жауабының тақырыбы жарамсыз.</value>
+  </data>
+  <data name="InvalidSpartanStatus" xml:space="preserve">
+    <value>Spartan күй коды жарамсыз.</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Интерфейс тілі</value>
+  </data>
+  <data name="LanguageRestart" xml:space="preserve">
+    <value>Тіл Cofiteria келесі рет іске қосылғанда өзгереді.</value>
+  </data>
+  <data name="LastDay" xml:space="preserve">
+    <value>Соңғы 24 сағат</value>
+  </data>
+  <data name="LastHour" xml:space="preserve">
+    <value>Соңғы сағат</value>
+  </data>
+  <data name="LastMonth" xml:space="preserve">
+    <value>Соңғы 30 күн</value>
+  </data>
+  <data name="LastWeek" xml:space="preserve">
+    <value>Соңғы 7 күн</value>
+  </data>
+  <data name="LinkColor" xml:space="preserve">
+    <value>Сілтеме түсі…</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Жүктелуде…</value>
+  </data>
+  <data name="LoadingCancelled" xml:space="preserve">
+    <value>Жүктеу тоқтатылды.</value>
+  </data>
+  <data name="LoadingImages" xml:space="preserve">
+    <value>Суреттер жүктелуде…</value>
+  </data>
+  <data name="MainFont" xml:space="preserve">
+    <value>Негізгі қаріп</value>
+  </data>
+  <data name="MissingGeminiMetadata" xml:space="preserve">
+    <value>Gemini жауабында метадеректер жоқ.</value>
+  </data>
+  <data name="MissingOpenSsl" xml:space="preserve">
+    <value>TLS үшін Cofiteria.exe жанында libssl-3.dll және libcrypto-3.dll (x86) файлдары қажет.</value>
+  </data>
+  <data name="MissingResponseHeader" xml:space="preserve">
+    <value>Сервер жауап тақырыбын жібермей қосылымды жапты.</value>
+  </data>
+  <data name="NewTab" xml:space="preserve">
+    <value>Жаңа қойынды</value>
+  </data>
+  <data name="NewTabTip" xml:space="preserve">
+    <value>Жаңа қойынды (Ctrl+T)</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Ашу</value>
+  </data>
+  <data name="OpenHistoryError" xml:space="preserve">
+    <value>Шолу тарихын ашу мүмкін болмады.
+
+{0}</value>
+  </data>
+  <data name="OpenWebLink" xml:space="preserve">
+    <value>Веб-сілтемені ашу</value>
+  </data>
+  <data name="PageContent" xml:space="preserve">
+    <value>Бет мазмұны</value>
+  </data>
+  <data name="PageUnavailable" xml:space="preserve">
+    <value>Бет қолжетімсіз</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Кезең</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Алдын ала қарау</value>
+  </data>
+  <data name="Redirect" xml:space="preserve">
+    <value>Қайта бағыттау</value>
+  </data>
+  <data name="RedirectTarget" xml:space="preserve">
+    <value>Сервер мына мекенжайға қайта бағыттады:</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>Жаңарту</value>
+  </data>
+  <data name="RemoveBookmark" xml:space="preserve">
+    <value>Бетбелгіні жою</value>
+  </data>
+  <data name="RemoveFromBar" xml:space="preserve">
+    <value>Тақтадан алып тастау</value>
+  </data>
+  <data name="RequestTimeout" xml:space="preserve">
+    <value>Сұраудың күту уақыты аяқталды.</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Қалпына келтіру</value>
+  </data>
+  <data name="ResponseTooLarge" xml:space="preserve">
+    <value>Жауап өлшемі браузер шегінен асады.</value>
+  </data>
+  <data name="SampleLink" xml:space="preserve">
+    <value>Сілтеме үлгісі</value>
+  </data>
+  <data name="SamplePage" xml:space="preserve">
+    <value>Бет үлгісі</value>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>Беттегі мәтін осылай көрінеді.</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Сақтау</value>
+  </data>
+  <data name="SaveFile" xml:space="preserve">
+    <value>Файлды сақтау…</value>
+  </data>
+  <data name="SaveSettingsError" xml:space="preserve">
+    <value>Баптауларды сақтау мүмкін болмады.
+
+{0}</value>
+  </data>
+  <data name="SaveVisitError" xml:space="preserve">
+    <value>Кіру жазбасын сақтау мүмкін болмады. {0}</value>
+  </data>
+  <data name="SavedBookmarks" xml:space="preserve">
+    <value>Сақталған бетбелгілер</value>
+  </data>
+  <data name="SearchTerms" xml:space="preserve">
+    <value>Іздеу сұрауы</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Жіберу</value>
+  </data>
+  <data name="ServerLineTooLong" xml:space="preserve">
+    <value>Сервер тым ұзын жол жіберді.</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Баптаулар</value>
+  </data>
+  <data name="SiteInput" xml:space="preserve">
+    <value>Сайтқа дерек енгізу</value>
+  </data>
+  <data name="SpartanHeaderAscii" xml:space="preserve">
+    <value>Spartan жауабының тақырыбы ASCII кодтауында болуы керек.</value>
+  </data>
+  <data name="SpartanProtocol" xml:space="preserve">
+    <value>Spartan хаттамасы</value>
+  </data>
+  <data name="SpartanRedirectPath" xml:space="preserve">
+    <value>Spartan қайта бағыттауы абсолют жолды көрсетуі керек.</value>
+  </data>
+  <data name="SpartanRedirectServer" xml:space="preserve">
+    <value>Spartan қайта бағыттауы сол серверде қалуы керек.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Тоқтату</value>
+  </data>
+  <data name="Stopped" xml:space="preserve">
+    <value>Тоқтатылды</value>
+  </data>
+  <data name="TextColor" xml:space="preserve">
+    <value>Мәтін түсі…</value>
+  </data>
+  <data name="TooManyRedirects" xml:space="preserve">
+    <value>Сервер тым көп қайта бағыттау жіберді.</value>
+  </data>
+  <data name="UnsupportedEncoding" xml:space="preserve">
+    <value>Мәтін кодтауына қолдау көрсетілмейді.</value>
+  </data>
+  <data name="UnsupportedProtocol" xml:space="preserve">
+    <value>Мекенжайда қолдау көрсетілмейтін хаттама қолданылған.</value>
+  </data>
+  <data name="Visits" xml:space="preserve">
+    <value>Кірулер</value>
+  </data>
+  <data name="WrongOpenSslArchitecture" xml:space="preserve">
+    <value>Орнатылған OpenSSL кітапханалары x86 үшін құрастырылуы керек.</value>
+  </data>
+  <data name="WrongOpenSslVersion" xml:space="preserve">
+    <value>Орнатылған кітапханаларда қажетті OpenSSL 3.x API интерфейстері жоқ.</value>
+  </data>
+</root>

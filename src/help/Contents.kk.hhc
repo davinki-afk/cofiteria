@@ -1,0 +1,26 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+</head>
+<body>
+<ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Браузерді пайдалану">
+    <param name="Local" value="kk/intro.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Хаттамалар">
+    <param name="Local" value="kk/protocols.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Баптаулар">
+    <param name="Local" value="kk/settings.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Деректер">
+    <param name="Local" value="kk/storage.html">
+  </object></li>
+</ul>
+</body>
+</html>

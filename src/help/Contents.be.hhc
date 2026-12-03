@@ -1,0 +1,26 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+</head>
+<body>
+<ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Праца з браўзерам">
+    <param name="Local" value="be/intro.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Пратаколы">
+    <param name="Local" value="be/protocols.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Налады">
+    <param name="Local" value="be/settings.html">
+  </object></li>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Захоўванне даных">
+    <param name="Local" value="be/storage.html">
+  </object></li>
+</ul>
+</body>
+</html>

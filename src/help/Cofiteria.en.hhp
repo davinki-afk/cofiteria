@@ -1,0 +1,14 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=Cofiteria.en.chm
+Contents file=Contents.en.hhc
+Default topic=en/intro.html
+Language=0x409 English (United States)
+Title=Cofiteria
+
+[FILES]
+en/intro.html
+en/protocols.html
+en/settings.html
+en/storage.html
+help.css
