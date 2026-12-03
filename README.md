@@ -1,66 +1,66 @@
 # Cofiteria
 
-Браузер Windows x86 на WinForms и .NET Framework 4.0. Поддерживает Gemini, Gopher, Spartan, Finger, Text, Nex и Scroll. В каждой вкладке своя история переходов. Кнопка «+» после последней вкладки открывает новую. Кнопка «×» на вкладке закрывает её. Ссылки открываются в новой вкладке по Ctrl+клику или средней кнопкой мыши. Ctrl+L переводит фокус в адресную строку, Ctrl+T открывает вкладку, Ctrl+W закрывает её.
+Cofiteria is a Windows x86 browser built with WinForms and .NET Framework 4.0. It supports Gemini, Gopher, Spartan, Finger, Text, Nex, and Scroll. Each tab has its own navigation history. Click **+** after the last tab to open a new tab, or click **×** on a tab to close it. Ctrl-click or middle-click a link to open it in a new tab. Ctrl+L focuses the address bar, Ctrl+T opens a tab, and Ctrl+W closes it.
 
-Звезда добавляет или удаляет закладку на время сеанса. Кнопка с папкой открывает окно закладок. Выберите закладку и нажмите **Добавить на панель**, чтобы закрепить её на панели под вкладками. Кнопка **Убрать с панели** убирает её с панели, сохраняя в списке.
+Click the star to add or remove a bookmark for the current session. Click the folder button to open the bookmarks window. Select a bookmark and click **Add to bar** to pin it to the bar below the tabs. Click **Remove from bar** to remove it from the bar while keeping it in the list.
 
-В меню с чашкой выберите **История просмотра**, чтобы увидеть посещённые адреса и открыть любой из них. История сохраняется между запусками. Кнопка **Очистить историю** удаляет записи за выбранный период после подтверждения.
+From the cup menu, choose **Browsing history** to see and reopen visited addresses. Browsing history is saved between sessions. Click **Clear history** to delete entries for the selected time range after confirming.
 
-В меню с чашкой откройте **Настройки** и перейдите на вкладку **Язык интерфейса**. Выберите язык и нажмите **Сохранить**. Выбор применяется при следующем запуске Cofiteria. Доступны русский, английский, украинский, белорусский и казахский. При первом запуске браузер использует язык интерфейса Windows, если он поддерживается, или английский.
+From the cup menu, open **Settings** and go to the **Interface language** tab. Select a language and click **Save**. Your choice takes effect the next time Cofiteria starts. Available languages are Russian, English, Ukrainian, Belarusian, and Kazakh. On first launch, the browser uses the Windows display language if supported and falls back to English otherwise.
 
-На вкладке **Оформление** можно выбрать шрифт, цвета и способ отображения изображений, а также посмотреть пример страницы.
+On the **Appearance** tab, you can choose the font, colors, and how images are displayed, and preview a sample page.
 
-На вкладке **Кэш** можно отключить кэширование или выбрать срок хранения страниц и изображений от 1 минуты до 24 часов. По умолчанию кэш хранится в памяти до закрытия браузера. Кнопки **Очистить страницы**, **Очистить медиа** и **Очистить всё** действуют сразу. Новый срок хранения применяется при нажатии **Сохранить**.
+On the **Cache** tab, you can disable caching or set how long pages and images are kept, from 1 minute to 24 hours. By default, the cache is kept in memory until the browser closes. **Clear pages**, **Clear media**, and **Clear all** take effect immediately. Click **Save** to apply a new retention period.
 
-В меню с чашкой выберите **Справка** или нажмите **F1**. В окне настроек **F1** открывает раздел о настройках. Справка открывается в Windows HTML Help на выбранном языке интерфейса. В разделе **Протоколы** описаны поддерживаемые адреса, порты по умолчанию и работа с TLS-сертификатами.
+From the cup menu, choose **Help** or press **F1**. In the settings window, **F1** opens the settings help topic. Help opens in Windows HTML Help in the selected interface language. The **Protocols** section describes supported addresses, default ports, and how TLS certificates are handled.
 
-## Запуск на Windows XP
+## Running on Windows XP
 
-Автор иконок браузера — [Yusuke Kamiyamane](https://p.yusukekamiyamane.com/).
+Browser icons by [Yusuke Kamiyamane](https://p.yusukekamiyamane.com/).
 
-Тему **TangoXP** создал **zoon62**. Для рамки окна использована графика варианта Blue. Встроенные PNG извлечены из `TangoXP.msstyles`. В метаданных темы указано «Creative commons».
+**zoon62** created the **TangoXP** theme. The window frame uses graphics from the Blue variant. The embedded PNGs were extracted from `TangoXP.msstyles`. The theme metadata lists “Creative commons”.
 
-Распакуйте `Cofiteria-xp-x86-help.zip` в одну папку и запустите `Cofiteria.exe`. Нужен установленный **.NET Framework 4.0**. Библиотеки `libssl-3.dll` и `libcrypto-3.dll` для TLS лежат рядом с EXE. Файлы справки находятся в подпапке `help`.
+Extract `Cofiteria-xp-x86-help.zip` into a single folder and run `Cofiteria.exe`. You need **.NET Framework 4.0** installed. The TLS libraries `libssl-3.dll` and `libcrypto-3.dll` are in the same folder as the executable. Help files are in the `help` subfolder.
 
-### Примеры адресов
+### Example addresses
 
 - `gemini://geminiprotocol.net/`
 - `gopher://gopher.floodgap.com/`
 - `spartan://spartan.mozz.us/`
-- `finger://mozz.us/michael` или `finger://michael@mozz.us`
+- `finger://mozz.us/michael` or `finger://michael@mozz.us`
 - `text://txt.textprotocol.org/`
 - `nex://nightfall.city/`
 
-Для Scroll укажите адрес с префиксом `scroll://`. Браузер запрашивает документ на языке интерфейса с английским в качестве запасного варианта, показывает метаданные ответа и отображает основные элементы Scrolltext.
+For Scroll, enter an address beginning with `scroll://`. The browser requests the document in the interface language with English as a fallback, shows response metadata, and renders basic Scrolltext elements.
 
-По ссылкам HTTP и HTTPS браузер предлагает открыть системный браузер. Файлы можно сохранить через **Сохранить файл…**. Лимиты загрузки составляют 1 МиБ для текста и 16 МиБ для файлов. Если ресурс Gemini или Scroll требует клиентский сертификат, приложение показывает соответствующий статус.
+For HTTP and HTTPS links, Cofiteria offers to open the system browser. Use **Save file…** to save files. Download limits are 1 MiB for text and 16 MiB for files. If a Gemini or Scroll resource requires a client certificate, the browser displays that status.
 
-## TLS и сертификаты
+## TLS and certificates
 
-Gemini и Scroll используют TLS. Text использует TCP на порту 1961 по умолчанию и TLS при указании порта 1965.
+Gemini and Scroll use TLS. Text uses TCP on port 1961 by default and TLS when port 1965 is specified.
 
-Браузер передаёт имя сервера через SNI для DNS-адресов и согласует TLS 1.3 или 1.2 через OpenSSL. Он проверяет имя и срок действия сертификата и сохраняет SHA-256 отпечаток при первом подключении к каждому хосту и порту. Этот подход позволяет открывать капсулы с самоподписанными сертификатами.
+For DNS hostnames, the browser sends the server name via SNI. It negotiates TLS 1.3 or 1.2 through OpenSSL, checks the certificate name and validity period, and stores the SHA-256 fingerprint on the first connection to each host and port. This allows the browser to open capsules with self-signed certificates.
 
-При смене сертификата браузер блокирует запрос и показывает оба отпечатка и путь к файлу доверия. После независимой проверки нового отпечатка удалите указанный файл и откройте адрес заново. Файлы хранятся в папке `SmallWebBrowser\certificates` внутри локальных данных пользователя.
+If the certificate changes, the browser blocks the request and shows both fingerprints and the path to the trust file. After independently verifying the new fingerprint, delete the indicated file and reopen the address. These files are stored in `SmallWebBrowser\certificates` under the user's local application data folder.
 
-## Сборка
+## Building
 
-Переводы интерфейса хранятся в `src/lang` и при сборке копируются в подпапку `lang` рядом с `Cofiteria.exe`. Чтобы изменить перевод в готовой сборке, отредактируйте файл нужного языка и перезапустите браузер.
+Interface translations are stored in `src/lang`. The build copies them into the `lang` subfolder next to `Cofiteria.exe`. To change a translation in an existing build, edit the corresponding language file and restart the browser.
 
-Откройте `src/Cofiteria.csproj` в Visual Studio с поддержкой .NET Framework 4.0 или соберите проект через MSBuild.
+Open `src/Cofiteria.csproj` in Visual Studio with .NET Framework 4.0 support, or build the project with MSBuild.
 
 ```bat
 msbuild src\Cofiteria.csproj /p:Configuration=Release
 ```
 
-Выходные файлы появятся в `src\bin\Release`. Для TLS нужны две x86-библиотеки OpenSSL 3.5.9. Их можно скопировать из архива браузера или собрать самостоятельно. SHA-256 архива `openssl-3.5.9.tar.gz` равен `603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a`. [Исходный код OpenSSL 3.5.9](https://github.com/openssl/openssl/releases/tag/openssl-3.5.9)
+The build output goes to `src\bin\Release`. TLS requires two x86 OpenSSL 3.5.9 libraries. You can copy them from the browser archive or build them yourself. The SHA-256 hash of `openssl-3.5.9.tar.gz` is `603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a`. [OpenSSL 3.5.9 source code](https://github.com/openssl/openssl/releases/tag/openssl-3.5.9)
 
-При сборке готовые файлы `Cofiteria.*.chm` копируются в подпапку `help` рядом с `Cofiteria.exe`. После правок справки скомпилируйте соответствующий проект `Cofiteria.<язык>.hhp` из папки `src/help` в HTML Help Workshop. Если установлен Free Pascal с `chmcmd`, из той же папки можно выполнить, например, `chmcmd Cofiteria.uk.hhp`. Страницы справки используют UTF-8. Английское оглавление сохранено в Windows-1252, остальные — в Windows-1251. В казахском проекте код языка `0x419` задаёт кодировку Windows-1251 для оглавления. [Компилятор Microsoft HTML Help](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/htmlhelp/about-the-html-help-compiler)
+The build copies the precompiled `Cofiteria.*.chm` files into the `help` subfolder next to `Cofiteria.exe`. After editing the help, compile the corresponding `Cofiteria.<language>.hhp` project from `src/help` in HTML Help Workshop. If you have Free Pascal with `chmcmd` installed, you can run a command such as `chmcmd Cofiteria.uk.hhp` from the same directory. Help pages use UTF-8. The English table of contents uses Windows-1252, and the others use Windows-1251. In the Kazakh project, the language code `0x419` sets the table of contents encoding to Windows-1251. [Microsoft HTML Help Compiler](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/htmlhelp/about-the-html-help-compiler)
 
-На Linux используйте кросс-компилятор MinGW-w64 **i686 с MSVCRT**, Perl и GNU Make. Для Windows XP использован GCC 12 с MinGW-w64 10 из Debian 12.
+On Linux, use the MinGW-w64 **i686 cross-compiler with MSVCRT**, Perl, and GNU Make. The Windows XP build used GCC 12 with MinGW-w64 10 from Debian 12.
 
 ```sh
 tools/build-openssl-xp.sh /path/to/openssl-3.5.9 src/bin/Release
 ```
 
-Спецификации протоколов. [Gemini](https://geminiprotocol.net/docs/protocol-specification.gmi) · [Gopher](https://www.rfc-editor.org/rfc/rfc1436) · [Spartan](https://github.com/michael-lazar/spartan/blob/main/public/specification.gmi) · [Finger](https://www.rfc-editor.org/rfc/rfc1288) · [Text](https://textprotocol.org/) · [Nex](https://nightfall.city/nex/info/specification.txt) · [Scroll](https://github.com/michael-lazar/smolnet-portal/blob/main/docs/scroll_spec.txt)
+Protocol specifications. [Gemini](https://geminiprotocol.net/docs/protocol-specification.gmi) · [Gopher](https://www.rfc-editor.org/rfc/rfc1436) · [Spartan](https://github.com/michael-lazar/spartan/blob/main/public/specification.gmi) · [Finger](https://www.rfc-editor.org/rfc/rfc1288) · [Text](https://textprotocol.org/) · [Nex](https://nightfall.city/nex/info/specification.txt) · [Scroll](https://github.com/michael-lazar/smolnet-portal/blob/main/docs/scroll_spec.txt)
